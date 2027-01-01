@@ -64,9 +64,41 @@ export default function Home() {
         </div>
       </section>
 
+      <section id="packages" className="container py-24">
+        <div className="eyebrow mb-6">02 / Ways to work together</div>
+        <div className="mb-12 flex flex-col justify-between gap-8 md:flex-row md:items-end">
+          <h2 className="section-title">The right build <span className="text-white/35">for your next move.</span></h2>
+          <p className="max-w-xs text-sm leading-6 text-white/50">Clear starting points. Every project is scoped around your goals before work begins.</p>
+        </div>
+        <div className="grid gap-4 lg:grid-cols-3">
+          <article className="card rounded-2xl p-7">
+            <span className="text-[10px] tracking-[.18em] text-lime">01 / START STRONG</span>
+            <h3 className="mt-5 text-2xl font-semibold">Landing page</h3>
+            <p className="mt-3 min-h-12 text-sm leading-6 text-white/50">A focused page for a product, service, campaign or personal brand.</p>
+            <ul className="mt-7 space-y-3 text-sm text-white/65"><li>• Custom responsive layout</li><li>• Clear calls to action</li><li>• Contact integration</li><li>• Basic search optimisation</li></ul>
+            <a className="mt-9 inline-flex items-center text-sm font-semibold text-lime hover:text-white" href="https://wa.me/2349164029756?text=Hello%20WhityRay%2C%20I%27m%20interested%20in%20a%20landing%20page.">Discuss this package <ArrowUpRight className="ml-2 h-4 w-4"/></a>
+          </article>
+          <article className="rounded-2xl border border-lime/40 bg-[#151c12] p-7">
+            <span className="text-[10px] tracking-[.18em] text-lime">02 / BUILD CREDIBILITY</span>
+            <h3 className="mt-5 text-2xl font-semibold">Business website</h3>
+            <p className="mt-3 min-h-12 text-sm leading-6 text-white/55">A complete online presence that explains what you do and builds trust.</p>
+            <ul className="mt-7 space-y-3 text-sm text-white/70"><li>• Multi-section or multi-page site</li><li>• Services and about pages</li><li>• Contact and enquiry pathways</li><li>• Responsive and SEO-ready setup</li></ul>
+            <a className="mt-9 inline-flex items-center text-sm font-semibold text-lime hover:text-white" href="https://wa.me/2349164029756?text=Hello%20WhityRay%2C%20I%27m%20interested%20in%20a%20business%20website.">Discuss this package <ArrowUpRight className="ml-2 h-4 w-4"/></a>
+          </article>
+          <article className="card rounded-2xl p-7">
+            <span className="text-[10px] tracking-[.18em] text-lime">03 / SELL ONLINE</span>
+            <h3 className="mt-5 text-2xl font-semibold">Online store</h3>
+            <p className="mt-3 min-h-12 text-sm leading-6 text-white/50">An e-commerce experience for presenting products and taking orders.</p>
+            <ul className="mt-7 space-y-3 text-sm text-white/65"><li>• Product and category setup</li><li>• Cart and checkout configuration</li><li>• Store management basics</li><li>• Payment options scoped to region</li></ul>
+            <a className="mt-9 inline-flex items-center text-sm font-semibold text-lime hover:text-white" href="https://wa.me/2349164029756?text=Hello%20WhityRay%2C%20I%27m%20interested%20in%20an%20online%20store.">Discuss this package <ArrowUpRight className="ml-2 h-4 w-4"/></a>
+          </article>
+        </div>
+        <p className="mt-6 text-xs leading-5 text-white/35">Pricing is provided after a short discovery discussion and written scope. Domain, hosting, paid themes, plugins and third-party fees are quoted separately where applicable.</p>
+      </section>
+
       <section id="work" className="border-y border-white/10 bg-[#0d1111] py-28">
         <div className="container">
-          <div className="eyebrow mb-6">02 / Selected concepts</div>
+          <div className="eyebrow mb-6">03 / Selected concepts</div>
           <div className="mb-14 flex flex-col justify-between gap-8 md:flex-row md:items-end"><h2 className="section-title">Work with <span className="text-lime">purpose.</span></h2><p className="max-w-xs text-sm leading-6 text-white/50">A preview of the kinds of digital experiences we create. These are concept explorations, not claimed client commissions.</p></div>
           <div className="grid gap-5 md:grid-cols-3">
             {projects.map((project, index) => <article key={project.name} className="group">
@@ -83,14 +115,14 @@ export default function Home() {
       </section>
 
       <section id="about" className="container grid gap-12 py-28 lg:grid-cols-2 lg:items-center">
-        <div><div className="eyebrow mb-6">03 / The approach</div><h2 className="section-title">Good work is more than <span className="text-white/35">good-looking.</span></h2></div>
+        <div><div className="eyebrow mb-6">04 / The approach</div><h2 className="section-title">Good work is more than <span className="text-white/35">good-looking.</span></h2></div>
         <div className="space-y-7 text-sm leading-7 text-white/55"><p>WhityRay Digital Studio brings design thinking and practical development together. The aim is simple: make digital products that look considered, work reliably and support real business objectives.</p><p>We value clear communication, thoughtful structure, responsive performance and details that make the experience feel complete.</p><div className="border-l border-lime pl-5 text-base text-white">Understand the goal. Design the experience. Build it properly.</div></div>
       </section>
 
       <section id="contact" className="container pb-24">
         <div className="relative overflow-hidden rounded-3xl border border-lime/20 bg-[#151c12] px-8 py-16 md:px-16 md:py-20">
           <div className="absolute -right-24 -top-32 h-96 w-96 rounded-full border border-lime/10" /><div className="absolute -right-8 -top-16 h-64 w-64 rounded-full border border-lime/10" />
-          <div className="relative max-w-3xl"><div className="eyebrow mb-6">04 / Start a project</div><h2 className="text-[clamp(44px,7vw,82px)] font-semibold leading-[.95] tracking-[-.07em]">Have an idea?<br/><span className="text-lime">Let’s build it.</span></h2><p className="mt-7 max-w-md text-sm leading-6 text-white/55">Tell us what you’re working on and what you need. We’ll take it from there.</p><div className="mt-9 flex flex-wrap gap-3"><a href="https://wa.me/2349164029756?text=Hello%20WhityRay%20Digital%20Studio%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noreferrer" className="inline-flex items-center rounded-full bg-lime px-7 py-4 text-sm font-bold text-ink transition hover:bg-white">Chat on WhatsApp <ArrowUpRight className="ml-3 h-4 w-4"/></a><a href="mailto:whityray939@gmail.com?subject=Project%20enquiry" className="inline-flex items-center rounded-full border border-white/20 px-7 py-4 text-sm font-semibold text-white transition hover:border-lime hover:text-lime">Email the studio <ArrowUpRight className="ml-3 h-4 w-4"/></a></div></div>
+          <div className="relative max-w-3xl"><div className="eyebrow mb-6">05 / Start a project</div><h2 className="text-[clamp(44px,7vw,82px)] font-semibold leading-[.95] tracking-[-.07em]">Have an idea?<br/><span className="text-lime">Let’s build it.</span></h2><p className="mt-7 max-w-md text-sm leading-6 text-white/55">Tell us what you’re working on and what you need. We’ll take it from there.</p><div className="mt-9 flex flex-wrap gap-3"><a href="https://wa.me/2349164029756?text=Hello%20WhityRay%20Digital%20Studio%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noreferrer" className="inline-flex items-center rounded-full bg-lime px-7 py-4 text-sm font-bold text-ink transition hover:bg-white">Chat on WhatsApp <ArrowUpRight className="ml-3 h-4 w-4"/></a><a href="mailto:whityray939@gmail.com?subject=Project%20enquiry" className="inline-flex items-center rounded-full border border-white/20 px-7 py-4 text-sm font-semibold text-white transition hover:border-lime hover:text-lime">Email the studio <ArrowUpRight className="ml-3 h-4 w-4"/></a></div></div>
         </div>
       </section>
 
