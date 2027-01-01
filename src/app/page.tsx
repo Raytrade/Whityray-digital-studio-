@@ -17,7 +17,7 @@ export default function Home() {
   return (
     <main className="overflow-hidden">
       <header className="container flex h-20 items-center justify-between border-b border-white/10">
-        <a href="#home" className="text-lg font-bold tracking-tight">WHITYRAY<span className="text-lime">.</span></a>
+        <a href="#home" aria-label="WhityRay Digital Studio home" className="flex items-center gap-2.5"><svg viewBox="0 0 48 48" aria-hidden="true" className="h-9 w-9"><path d="M5 10 14 37 24 17 34 37 43 10" fill="none" stroke="#c8f169" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round"/><path d="M9 39h30" stroke="white" strokeWidth="2" strokeLinecap="round"/></svg><span className="text-lg font-bold tracking-tight">WHITYRAY<span className="text-lime">.</span><span className="mt-0.5 block text-[8px] font-medium tracking-[.28em] text-white/45">DIGITAL STUDIO</span></span></a>
         <nav className="hidden items-center gap-8 text-sm text-white/65 md:flex">
           <a className="transition hover:text-lime" href="#services">Services</a>
           <a className="transition hover:text-lime" href="#work">Selected work</a>
@@ -94,7 +94,7 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className="container flex flex-col justify-between gap-5 border-t border-white/10 py-8 text-xs text-white/40 sm:flex-row sm:items-center"><a href="#home" className="font-bold tracking-tight text-white">WHITYRAY<span className="text-lime">.</span></a><span>Independent digital studio · Design with intent. Build with purpose.</span><a href="#home" className="transition hover:text-lime">Back to top <ArrowUpRight className="ml-1 inline h-3 w-3"/></a></footer>
+      <footer className="container flex flex-col justify-between gap-5 border-t border-white/10 py-8 text-xs text-white/40 sm:flex-row sm:items-center"><a href="#home" aria-label="WhityRay Digital Studio home" className="flex items-center gap-2 font-bold tracking-tight text-white"><svg viewBox="0 0 48 48" aria-hidden="true" className="h-7 w-7"><path d="M5 10 14 37 24 17 34 37 43 10" fill="none" stroke="#c8f169" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round"/><path d="M9 39h30" stroke="white" strokeWidth="2" strokeLinecap="round"/></svg>WHITYRAY<span className="text-lime">.</span></a><span>Independent digital studio · Design with intent. Build with purpose.</span><a href="#home" className="transition hover:text-lime">Back to top <ArrowUpRight className="ml-1 inline h-3 w-3"/></a></footer>
     </main>
   );
 }
