@@ -1,3 +1,4 @@
+import EnquiryForm from "./enquiry-form";
 import { ArrowDownRight, ArrowRight, ArrowUpRight, Code2, Layers3, ShoppingBag, Sparkles, WandSparkles, Workflow } from "lucide-react";
 
 const services = [
@@ -117,6 +118,15 @@ export default function Home() {
       <section id="about" className="container grid gap-12 py-28 lg:grid-cols-2 lg:items-center">
         <div><div className="eyebrow mb-6">04 / The approach</div><h2 className="section-title">Good work is more than <span className="text-white/35">good-looking.</span></h2></div>
         <div className="space-y-7 text-sm leading-7 text-white/55"><p>WhityRay Digital Studio brings design thinking and practical development together. The aim is simple: make digital products that look considered, work reliably and support real business objectives.</p><p>We value clear communication, thoughtful structure, responsive performance and details that make the experience feel complete.</p><div className="border-l border-lime pl-5 text-base text-white">Understand the goal. Design the experience. Build it properly.</div></div>
+      </section>
+
+      <section id="enquiry" className="container py-24">
+        <div className="eyebrow mb-6">05 / Project enquiry</div>
+        <div className="mb-10 grid gap-6 md:grid-cols-[1fr_.7fr] md:items-end">
+          <h2 className="section-title">Tell us what <span className="text-lime">you’re building.</span></h2>
+          <p className="text-sm leading-6 text-white/50">Share a few details about your project. Your enquiry will be prepared in WhatsApp so you can review it and send it directly.</p>
+        </div>
+        <EnquiryForm />
       </section>
 
       <section id="contact" className="container pb-24">
